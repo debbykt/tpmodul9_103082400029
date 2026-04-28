@@ -9,6 +9,7 @@ namespace tpmodul9_103082400029.Controllers
     {
         private static List<Mahasiswa> mahasiswaList = new List<Mahasiswa>
         {
+            //Kelompok
             new Mahasiswa { Nama = "Debby", Nim = "103082400029" },
             new Mahasiswa { Nama = "Miratun", Nim = "103082400001" },
             new Mahasiswa { Nama = "Amanda", Nim = "103082400039" },
